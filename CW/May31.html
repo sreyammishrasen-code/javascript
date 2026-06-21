@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="hw.css" /> -->
+    <style>
+     /* #parent {
+      background-color: lightblue; 
+      height: 400px; 
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     }
+
+     button {
+      color: white; 
+      background-color: rgb(24, 56, 61); 
+      padding: 10px 20px; 
+      border: none; 
+      border-radius: 5px;
+     }
+
+     #parent1 {
+      margin-top: 3rem;
+      background-color: rgb(158, 102, 102); 
+      height: 200px; 
+      width: 30%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+     } */
+
+     .main {
+      background-color: lightblue; 
+      height: 200px; 
+      width: 30%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      padding: 2rem;
+     }
+
+     .btn {
+      color: white; 
+      background-color: rgb(24, 56, 61); 
+      padding: 10px 20px; 
+      border: none; 
+      border-radius: 5px;
+      margin: 0.5rem;
+      cursor: pointer;
+     }
+
+    #time {
+      font-size: 1.5rem;
+      font-weight: 500;
+    }
+    </style>
+  </head>
+  <body>
+    <!-- event bubbling - when an event is triggered on a child element, it will bubble up to its parent elements -->
+     <!-- <div id="parent">
+      <button id="child">Click</button>
+     </div>
+
+     <div id="parent1">
+       <div id="child1">
+        <div id="child2">
+          <button>Click Me</button>
+        </div>
+      </div>
+     </div> -->
+
+     <div class="main">
+      <h2>Stopwatch</h2>
+      <button class="btn" id="start">Start</button>
+      <button class="btn" id="stop">Stop</button>
+      <p id="time">0</p>
+     </div>
+
+     <script>
+      // let parent = document.getElementById("parent");
+      // let child = document.getElementById("child");
+      // let parent1 = document.getElementById("parent1");
+      // parent.addEventListener("click", function() {
+      //   console.log("parent clicked");
+      // });
+
+      // parent.addEventListener("click", function() {
+      //   console.log("parent clicked");
+      // }, true); // useCapture - when set to true, the event will be captured during the capturing phase instead of bubbling phase
+
+      // child.addEventListener("click", function(event) {
+      //   console.log("child clicked");
+      //   // event.stopPropagation(); // stop the event from bubbling up to the parent element
+      // });
+
+      // parent1.addEventListener("click", function(event) {
+      //   console.log("parent1 clicked");
+      //   if(event.target.tagName === "BUTTON") {
+      //     console.log("button clicked");
+      //   }
+      // });
+
+      // document.addEventListener("DOMContentLoaded", function() {
+      //   console.log("DOM ready");
+      // })
+
+      // window.addEventListener("load", function() {
+      //   console.log("window loaded");
+      // })
+
+      let startbtn = document.getElementById("start");
+      let stopbtn = document.getElementById("stop");
+      let time = document.getElementById("time");
+      let intervalid;
+
+      startbtn.addEventListener("click", function() {
+        let count = 0;
+        intervalid = setInterval(function() {
+          count++;
+          time.innerHTML = count;
+        }, 1000);
+      });
+      
+      stopbtn.addEventListener("click", function() {
+        clearInterval(intervalid);
+      });
+     </script>
+  </body>
+</html>

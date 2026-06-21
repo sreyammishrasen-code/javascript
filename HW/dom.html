@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        #my-btn {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- DOM - Document Object Model -->
+    <!-- DOM is a programming interface for web documents. It represents the page so that programs can change the document structure, style, and content. -->
+
+    <!-- <h2 id="heading"></h2> -->
+    <p>"P1 </p>
+    <p>"P2"</p>
+     <p>"P2"</p>
+    <h2 class="my-heading"></h2>
+    <h2 class="my-heading"></h2>
+    <p class="my-para">This is my para 1</p>
+    <p class="my-para">This is my para 2</p>
+    <p class="my-para">This is my para 3</p>
+
+    <button id="my-btn">Click Me</button>
+
+    <script>
+       // select the element with id "heading" and change its text content to "Hello, DOM!" 
+    //    let heading = document.getElementById("heading");
+    //    heading.textContent = "Hello, DOM!";
+    //    console.log(heading);
+
+    // selecting elements by tagname
+       let paragraphs = document.getElementsByTagName("p");
+       console.log(paragraphs);
+    //    paragraphs[0].textContent = "this is the first paragraph";
+        
+       paragraphs[0].textContent = "this is the first paragraph";
+       paragraphs[0].style.color = "red";
+       paragraphs[1].textContent = "this is the second paragraph";
+       paragraphs[1].style.color = "blue";
+        paragraphs[2].innerText = "this is the third paragraph";
+       paragraphs[2].style.color = "green";
+       // selecting elements by class name
+       let myPara = document.getElementsByClassName("my-para");
+        let myHeading = document.getElementsByClassName("my-heading");
+        myHeading[0].innerText = "this is the first myHeading";
+       console.log(myPara);
+    </script>
+</body>
+</html>
+
+<!-- change the text content of the paragraph element to "write some text here" using JavaScript. -->

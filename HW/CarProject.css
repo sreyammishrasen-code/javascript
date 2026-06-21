@@ -1,0 +1,100 @@
+.main {
+     height: 600px;
+    width: 900px;
+    background-color: rgb(83, 27, 27);
+    border-radius: 30px;
+    padding: 30px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column; /* change this */
+    justify-content: center;
+    align-items: center;
+}
+
+.child {
+    height: 150px;
+    width: 200px;
+    background-color: rgb(171, 171, 171);
+    border-radius: 30px;
+    padding: 20px;
+     display: flex;
+    flex-direction: column;   /* puts text on top, image under */
+    justify-content: center;
+    align-items: center;
+}
+
+.child1 {
+    height: 150px;
+    width: 200px;
+    background-color: rgb(171, 171, 171);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.child2 {
+    height: 150px;
+    width: 200px;
+    background-color: rgb(171, 171, 171);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.child3 
+{
+    height: 150px;
+    width: 200px;
+    background-color: rgb(72, 72, 72);
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#child_image {
+    width:50%;
+    height: 50%;
+    object-fit: cover; /* or contain */
+    border-radius: 15px;
+     flex-direction: column;
+}
+#child1_image {
+    width:50%;
+    height: 50%;
+    object-fit: cover; /* or contain */
+    border-radius: 15px;
+     flex-direction: column;
+}
+#child2_image {
+    width: 50%;
+    height: 50%;
+    object-fit: cover; /* or contain */
+    border-radius: 15px;
+     flex-direction: column;
+}
+#child3_image {
+    width:50%;
+    height: 50%;
+    object-fit: cover; /* or contain */
+    border-radius: 15px;
+     flex-direction: column;
+}
